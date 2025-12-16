@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pymongo
+reportlab
+google-generativeai
+langchain
+assemblyai
+Pillow
