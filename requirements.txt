@@ -1,9 +1,15 @@
 fastapi
 uvicorn
+python-dotenv
+
 sqlalchemy
+psycopg2-binary
 pymongo
-reportlab
+
 google-generativeai
 langchain
+langchain-google-genai
 assemblyai
 Pillow
+reportlab
+python-multipart
